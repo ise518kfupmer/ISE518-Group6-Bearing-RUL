@@ -24,7 +24,7 @@
 
 ## How to run (no manual steps)
 1. Click **Open in Colab** above.
-2. `Runtime → Run all` (≈ 2–3 minutes).
+2. `Runtime → Run all` (≈ 1–2 minutes).
    * The first code cell installs `pulp<3` (and `xgboost` if missing) automatically.
    * The data are read directly from public URLs. No download, upload, Drive mounting or credentials are needed.
 
