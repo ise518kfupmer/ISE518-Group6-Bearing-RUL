@@ -1,13 +1,13 @@
 # ISE 518 Group 6: Bearing RUL Prediction and Maintenance Decision Support
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ise518kfupmer/ISE518-Group6-Bearing-RUL/blob/main/ISE518_Final_Project_Group6.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ise518kfupmer/ISE518-Group6-Bearing-RUL/blob/main/ISE518 Final Project Group6.ipynb)
 
 **Course:** ISE 518 Data Analytics for Reliability and Maintenance, KFUPM (Dr. Alaa Khamis)
 
 **Team:** Abdulaziz Alsaqer, Abdulkarim Musse, Ali Alabdrabareda, Mohammed Almatowa
 
 ## Final Project Notebook
-`ISE518_Final_Project_Group6.ipynb` contains the complete project:
+`ISE518 Final Project Group6.ipynb` contains the complete project:
 1. Problem characterization
 2. Literature review
 3. Data loading from a public URL
